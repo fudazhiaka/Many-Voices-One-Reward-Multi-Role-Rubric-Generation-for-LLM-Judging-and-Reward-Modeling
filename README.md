@@ -5,5 +5,5 @@ Official implementation of Many-Voices-One-Reward-Multi-Role-Rubric-Generation-f
 How to use it:
 
 ```python
-
+python MRRG.py --dataset reward_bench --model_id openai/gpt-oss-20b
 ```
